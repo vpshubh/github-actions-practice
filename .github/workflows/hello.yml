@@ -4,8 +4,7 @@ name: Hello
 
 # On tells when the workflow should run
 on: 
-  workflow_dispatch: 
-  
+  workflow_dispatch:   
 # Jobs
 # Should be inside the Workflows
 # Jobs tell what the workflow should do; there can be one or more than one job, hence we write jobs
